@@ -5,6 +5,7 @@ public class sample01 {
 	public static void main(String[] args) {
 		System.out.println("原田大瑚");
 		System.out.println(22);
+		System.out.println("ソルクシーズグループ");
 	}
 
 }
